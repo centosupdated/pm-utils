@@ -5,7 +5,7 @@ Name: pm-utils
 Summary: Power management utilities and scripts
 License: GPLv2
 Version: 1.4.1
-Release: 24%{?dist}
+Release: 26%{?dist}
 Group: System Environment/Base
 URL: http://pm-utils.freedesktop.org
 %ifnarch s390 s390x
@@ -132,6 +132,12 @@ rm -rf %{_localstatedir}/run/pm-utils/{pm-suspend,pm-powersave}/storage/*
 %{_libdir}/pkgconfig/pm-utils.pc
 
 %changelog
+* Fri Jan 24 2014 Daniel Mach <dmach@redhat.com> - 1.4.1-26
+- Mass rebuild 2014-01-24
+
+* Fri Dec 27 2013 Daniel Mach <dmach@redhat.com> - 1.4.1-25
+- Mass rebuild 2013-12-27
+
 * Mon Jul  1 2013 Jaroslav Škarvada <jskarvad@redhat.com> - 1.4.1-24
 - Minor man fixes
 
